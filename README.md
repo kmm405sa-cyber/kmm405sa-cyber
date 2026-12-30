@@ -29,7 +29,7 @@ A suite of **10 original, zero-dependency CLI utilities** across Python, Go, Nod
 | [`bomdoctor`](https://github.com/kmm405sa-cyber/bomdoctor) | C# / .NET | Detects UTF-8/16/32 BOMs, mixed line endings, zero-width & Trojan Source bidi Unicode characters |
 | [`hostsguard`](https://github.com/kmm405sa-cyber/hostsguard) | PowerShell | Read-only OS hosts-file auditor (duplicates, invalid IPs, non-loopback local redirects) |
 | [`hashcheck`](https://github.com/kmm405sa-cyber/hashcheck) | C# / .NET | Generates and verifies SHA-256 / SHA-512 checksum manifests |
-| [`sslpeek`](https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools/tree/main/sslpeek) | PowerShell | TLS certificate expiry, issuer & SAN checker for HTTPS hosts and local `.pem`/`.crt` files |
+| [`sslpeek`](https://github.com/kmm405sa-cyber/sslpeek) | PowerShell | TLS certificate expiry, issuer & SAN checker for HTTPS hosts and local `.pem`/`.crt` files |
 
 ### Git, CI & Code Quality
 | Tool | Stack | Purpose |
