@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Riv0Labs — Systems, Open Source and Developer Tooling</title>
+  <desc id="desc">GitHub profile hero for Riv0Labs (kmm405sa-cyber) on light theme.</desc>
+  <defs>
+    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+    <linearGradient id="topBarL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="45%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="rAccentL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <pattern id="dotGridL" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#cbd5e1" opacity="0.65" />
+    </pattern>
+    <clipPath id="clipL">
+      <rect x="0" y="0" width="1200" height="280" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipL)">
+    <rect width="1200" height="280" fill="url(#bgL)" />
+    <rect width="1200" height="280" fill="url(#dotGridL)" />
+    <rect width="1200" height="3.5" fill="url(#topBarL)" />
+
+    <g transform="translate(46, 46)">
+      <polygon points="44,2 82,24 82,68 44,90 6,68 6,24" fill="#0f172a" stroke="#cbd5e1" stroke-width="2" />
+      <polygon points="44,8 77,27 77,65 44,84 11,65 11,27" fill="none" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2" />
+      <path d="M29 25 H48 C56 25 61 29.5 61 36.5 C61 42.5 57.5 46.5 51.5 48 L62 67 H51.5 L42 49 H37.5 V67 H29 V25 Z M37.5 32.5 V42 H47 C50.8 42 52.8 40 52.8 37.2 C52.8 34.3 50.8 32.5 47 32.5 H37.5 Z" fill="#f8fafc" />
+      <path d="M46 49 L51.5 48 L62 67 H51.5 Z" fill="url(#rAccentL)" />
+    </g>
+
+    <text x="150" y="68" fill="#0284c7" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.5">@kmm405sa-cyber  ·  Systems &amp; Open-Source Engineer</text>
+    <text x="150" y="114" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Riv0Labs</text>
+
+    <text x="48" y="168" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">TypeScript &amp; Go rendering/streaming systems · .NET IL tooling · Zero-dep CLI suites</text>
+
+    <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="600" text-anchor="middle">
+      <rect x="48" y="200" width="98" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" />
+      <text x="97" y="218" fill="#1d4ed8">TypeScript</text>
+
+      <rect x="154" y="200" width="52" height="28" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1" />
+      <text x="180" y="218" fill="#0369a1">Go</text>
+
+      <rect x="214" y="200" width="92" height="28" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1" />
+      <text x="260" y="218" fill="#6d28d9">C# / .NET</text>
+
+      <rect x="314" y="200" width="74" height="28" rx="6" fill="#fefce8" stroke="#fde047" stroke-width="1" />
+      <text x="351" y="218" fill="#a16207">Python</text>
+
+      <rect x="396" y="200" width="98" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" />
+      <text x="445" y="218" fill="#1e40af">PowerShell</text>
+
+      <rect x="502" y="200" width="80" height="28" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1" />
+      <text x="542" y="218" fill="#15803d">Node.js</text>
+
+      <rect x="590" y="200" width="92" height="28" rx="6" fill="#f0fdfa" stroke="#5eead4" stroke-width="1" />
+      <text x="636" y="218" fill="#0f766e">Zero Deps</text>
+    </g>
+
+    <rect x="720" y="36" width="434" height="206" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+    <line x1="720" y1="70" x2="1154" y2="70" stroke="#e2e8f0" stroke-width="1" />
+    <circle cx="742" cy="53" r="4.5" fill="#ef4444" fill-opacity="0.7" />
+    <circle cx="757" cy="53" r="4.5" fill="#f59e0b" fill-opacity="0.7" />
+    <circle cx="772" cy="53" r="4.5" fill="#10b981" fill-opacity="0.7" />
+    <text x="792" y="57" fill="#64748b" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12">riv0labs.manifest.json</text>
+
+    <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12">
+      <text x="740" y="102" fill="#64748b">"upstream":</text>
+      <text x="836" y="102" fill="#0369a1">"echarts · ollama · chi · ILSpy"</text>
+
+      <text x="740" y="132" fill="#64748b">"domains":</text>
+      <text x="836" y="132" fill="#6d28d9">"Rendering · SSE · IL AST · WPF"</text>
+
+      <text x="740" y="162" fill="#64748b">"cliTools":</text>
+      <text x="836" y="162" fill="#047857">"23 standalone · 0 ext deps"</text>
+
+      <text x="740" y="192" fill="#64748b">"standards":</text>
+      <text x="836" y="192" fill="#334155">"Dry-Run Safe · Deterministic"</text>
+
+      <text x="740" y="222" fill="#64748b">"region":</text>
+      <text x="836" y="222" fill="#b45309">"Saudi Arabia"</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+</svg>
