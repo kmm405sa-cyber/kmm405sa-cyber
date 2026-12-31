@@ -2,14 +2,14 @@
   <img src="assets/banner.svg" alt="Riv0Labs — Systems, Compilers and Developer Tooling" width="100%" />
 </p>
 
-Software engineer focused on **.NET / C# compilers and tooling**, **Go middleware &amp; streaming systems**, **Windows desktop utilities**, and **zero-dependency CLI automation**.
+Software engineer focused on **.NET / C# compilers and tooling**, **TypeScript / Go rendering &amp; streaming systems**, **Windows desktop utilities**, and **zero-dependency CLI automation**.
 
 ---
 
 ## Focus Areas
 
 - **.NET / C# Compilers &amp; Tooling** — IL decompilation, statement lowering, and deterministic source, encoding, and schedule analyzers (`ILSpy`, `bomdoctor`, `cronexplain`, `hashcheck`).
-- **Go Middleware &amp; Streaming Systems** — Anthropic SSE streaming pipelines, trusted-proxy IP handling, and race-safe concurrent Go TUIs (`ollama`, `chi`, `agent-security`, `flakegrep`, `logburst`).
+- **TypeScript / Go Rendering &amp; Streaming Systems** — Canvas/SVG chart layout geometry, Anthropic SSE streaming pipelines, trusted-proxy IP handling, and race-safe Go TUIs (`echarts`, `ollama`, `chi`, `agent-security`, `flakegrep`, `logburst`).
 - **Windows Desktop Utilities** — Native WPF/XAML workflows, settings backup/restore pipelines, shell integration, and OS/TLS inspection (`FileConverter`, `hostsguard`, `sslpeek`, `pathdoctor`).
 - **CLI Automation &amp; Security Tooling** — Offline SQL migration safety linters, deterministic release/config auditors, and cross-platform CLI utilities (`Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`).
 
@@ -19,6 +19,7 @@ Software engineer focused on **.NET / C# compilers and tooling**, **Go middlewar
 
 | Repository | Pull Request | Area | Summary |
 |---|---|---|---|
+| [`apache/echarts`](https://github.com/apache/echarts) | [`#22155`](https://github.com/apache/echarts/pull/22155) | TypeScript / DataViz | Accounts for `moveHandleSize` in `SliderZoomView` layout placeholders and breadth splitting so horizontal and vertical sliders never clip outside container bounds. |
 | [`ollama/ollama`](https://github.com/ollama/ollama) | [`#21140`](https://github.com/ollama/ollama/pull/21140) | Go / LLM Streaming | Streams `thinking_delta`, `signature_delta`, and `input_json_delta` SSE events in `WebSearchAnthropicWriter.writeStreamContentBlocks` for Anthropic web-search follow-up responses. |
 | [`go-chi/chi`](https://github.com/go-chi/chi) | [`#1325`](https://github.com/go-chi/chi/pull/1325) | Go / HTTP Middleware | Clarifies `ClientIPFromXFFTrustedProxies` `numTrustedProxies` IP-spoofing vs. proxy-IP pitfalls in godoc and adds regression tests in `middleware/client_ip_test.go`. |
 | [`icsharpcode/ILSpy`](https://github.com/icsharpcode/ILSpy) | [`#4493`](https://github.com/icsharpcode/ILSpy/pull/4493) | C# / .NET Decompiler | Emits switch-scoped local functions in `StatementBuilder` using `UnionFind`-based placement so decompiled switch blocks recompile cleanly without `CS0103`. |
