@@ -2,15 +2,16 @@
   <img src="assets/banner.svg" alt="Riv0Labs — Systems, Compilers and Developer Tooling" width="100%" />
 </p>
 
-Software engineer focused on **.NET / C# compilers and tooling**, **Windows desktop utilities**, and **zero-dependency CLI automation &amp; security tooling**.
+Software engineer focused on **.NET / C# compilers and tooling**, **Go middleware &amp; streaming systems**, **Windows desktop utilities**, and **zero-dependency CLI automation**.
 
 ---
 
 ## Focus Areas
 
 - **.NET / C# Compilers &amp; Tooling** — IL decompilation, statement lowering, and deterministic source, encoding, and schedule analyzers (`ILSpy`, `bomdoctor`, `cronexplain`, `hashcheck`).
+- **Go Middleware &amp; Streaming Systems** — Anthropic SSE streaming pipelines, trusted-proxy IP handling, and race-safe concurrent Go TUIs (`ollama`, `chi`, `agent-security`, `flakegrep`, `logburst`).
 - **Windows Desktop Utilities** — Native WPF/XAML workflows, settings backup/restore pipelines, shell integration, and OS/TLS inspection (`FileConverter`, `hostsguard`, `sslpeek`, `pathdoctor`).
-- **CLI Automation &amp; Security Tooling** — Race-safe concurrent Go TUIs, SQL migration safety linters, and offline-first CLI utilities (`agent-security`, `Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`).
+- **CLI Automation &amp; Security Tooling** — Offline SQL migration safety linters, deterministic release/config auditors, and cross-platform CLI utilities (`Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`).
 
 ---
 
@@ -18,6 +19,8 @@ Software engineer focused on **.NET / C# compilers and tooling**, **Windows desk
 
 | Repository | Pull Request | Area | Summary |
 |---|---|---|---|
+| [`ollama/ollama`](https://github.com/ollama/ollama) | [`#21140`](https://github.com/ollama/ollama/pull/21140) | Go / LLM Streaming | Streams `thinking_delta`, `signature_delta`, and `input_json_delta` SSE events in `WebSearchAnthropicWriter.writeStreamContentBlocks` for Anthropic web-search follow-up responses. |
+| [`go-chi/chi`](https://github.com/go-chi/chi) | [`#1325`](https://github.com/go-chi/chi/pull/1325) | Go / HTTP Middleware | Clarifies `ClientIPFromXFFTrustedProxies` `numTrustedProxies` IP-spoofing vs. proxy-IP pitfalls in godoc and adds regression tests in `middleware/client_ip_test.go`. |
 | [`icsharpcode/ILSpy`](https://github.com/icsharpcode/ILSpy) | [`#4493`](https://github.com/icsharpcode/ILSpy/pull/4493) | C# / .NET Decompiler | Emits switch-scoped local functions in `StatementBuilder` using `UnionFind`-based placement so decompiled switch blocks recompile cleanly without `CS0103`. |
 | [`Tichau/FileConverter`](https://github.com/Tichau/FileConverter) | [`#880`](https://github.com/Tichau/FileConverter/pull/880) | C# / WPF Desktop | Adds `Import` and `Export all` preset backup/restore workflows in `SettingsWindow` with XML validation, merge collision renaming, and cancel rollback. |
 | [`solongate/agent-security`](https://github.com/solongate/agent-security) | [`#521`](https://github.com/solongate/agent-security/pull/521) | Go / TUI &amp; Concurrency | Consolidates duplicate token counters across `live`, `audit`, and `panels` into a shared, race-safe `atomic.Int64` helper (`tui.NextToken()`) with concurrency tests. |
