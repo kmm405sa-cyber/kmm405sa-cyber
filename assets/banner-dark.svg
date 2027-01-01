@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title desc">
   <title id="title">Riv0Labs — Systems, Open Source and Developer Tooling</title>
-  <desc id="desc">GitHub profile hero for Riv0Labs (kmm405sa-cyber): TypeScript and Go systems, .NET IL tooling, WPF desktop, and 23 zero-dependency CLI utilities.</desc>
+  <desc id="desc">GitHub profile hero for Riv0Labs (kmm405sa-cyber): TypeScript and Go systems, .NET IL tooling, WPF desktop, and 24 zero-dependency CLI utilities.</desc>
   <defs>
     <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090d16" />
@@ -94,7 +94,7 @@
       <text x="836" y="132" fill="#c4b5fd">"Rendering · SSE · IL AST · WPF"</text>
 
       <text x="740" y="162" fill="#64748b">"cliTools":</text>
-      <text x="836" y="162" fill="#6ee7b7">"23 standalone · 0 ext deps"</text>
+      <text x="836" y="162" fill="#6ee7b7">"24 standalone · 0 ext deps"</text>
 
       <text x="740" y="192" fill="#64748b">"standards":</text>
       <text x="836" y="192" fill="#cbd5e1">"Dry-Run Safe · Deterministic"</text>

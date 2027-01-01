@@ -79,7 +79,7 @@
       <text x="836" y="132" fill="#6d28d9">"Rendering · SSE · IL AST · WPF"</text>
 
       <text x="740" y="162" fill="#64748b">"cliTools":</text>
-      <text x="836" y="162" fill="#047857">"23 standalone · 0 ext deps"</text>
+      <text x="836" y="162" fill="#047857">"24 standalone · 0 ext deps"</text>
 
       <text x="740" y="192" fill="#64748b">"standards":</text>
       <text x="836" y="192" fill="#334155">"Dry-Run Safe · Deterministic"</text>

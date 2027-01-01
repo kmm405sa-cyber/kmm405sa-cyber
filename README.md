@@ -14,7 +14,7 @@
   <a href="#open-source-contributions">Open-Source Contributions</a> &nbsp;·&nbsp;
   <a href="#focus-areas">Focus Areas</a> &nbsp;·&nbsp;
   <a href="#flagship-suite">Flagship Suite</a> &nbsp;·&nbsp;
-  <a href="#core-standalone-utilities">CLI Utilities (23)</a> &nbsp;·&nbsp;
+  <a href="#core-standalone-utilities">CLI Utilities (24)</a> &nbsp;·&nbsp;
   <a href="#engineering-standards">Standards</a>
 </p>
 
@@ -48,7 +48,7 @@
 - **.NET / C# Compilers &amp; Tooling** — IL decompilation, statement lowering, and deterministic encoding, schedule, and integrity analyzers (`ILSpy`, `bomdoctor`, `cronexplain`, `hashcheck`).
 - **TypeScript / Go Rendering &amp; Streaming Systems** — Canvas/SVG chart layout geometry, Anthropic SSE streaming pipelines, trusted-proxy IP handling, and race-safe Go TUIs (`echarts`, `ollama`, `chi`, `agent-security`, `flakegrep`, `logburst`).
 - **Windows Desktop Utilities** — Native WPF/XAML workflows, settings backup/restore pipelines, shell integration, and OS/TLS inspection (`FileConverter`, `hostsguard`, `sslpeek`, `pathdoctor`).
-- **CLI Automation &amp; Security Tooling** — Offline SQL migration safety linters, deterministic release/config auditors, and cross-platform CLI utilities (`Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`).
+- **CLI Automation &amp; Security Tooling** — Offline SQL migration safety linters, deterministic release/config auditors, pre-merge verification gates, and cross-platform CLI utilities (`Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`, `ctxproof`).
 
 ---
 
@@ -71,6 +71,7 @@ Curated suite of **10 original, zero-dependency developer CLI utilities** spanni
 | [`pathdoctor`](https://github.com/kmm405sa-cyber/pathdoctor) | PowerShell | Windows / Environment | Detects duplicate, missing, and shadowed `PATH` entries. |
 | [`sqlguard`](https://github.com/kmm405sa-cyber/sqlguard) | Python | Database Safety | Offline SQL migration safety linter flagging `DROP`, `TRUNCATE`, unguarded `DELETE`/`UPDATE`, and unsafe `NOT NULL` columns. |
 | [`commitrisk`](https://github.com/kmm405sa-cyber/commitrisk) | Python | Release / Git | Deterministic git diff blast-radius and release-risk scorer (`0–100`). |
+| [`ctxproof`](https://github.com/kmm405sa-cyber/ctxproof) | Python | Change Verification | Offline, context-aware pre-merge gate for secrets, documentation drift, missing tests, hygiene, change risk, and lockfile drift. |
 | [`flakegrep`](https://github.com/kmm405sa-cyber/flakegrep) | Go | Test Reliability | Cross-language flaky-test pattern detector (`sleep`, wall-clock usage, unseeded randomness, hardcoded ports). |
 | [`logburst`](https://github.com/kmm405sa-cyber/logburst) | Go | Log Diagnostics | Offline log silent-gap and per-minute error-burst anomaly finder. |
 
@@ -109,5 +110,5 @@ Curated suite of **10 original, zero-dependency developer CLI utilities** spanni
   Saudi Arabia &nbsp;·&nbsp;
   <a href="https://discord.gg/zqTrphJHTT">Discord</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools">Flagship Suite</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kmm405sa-cyber?tab=repositories">All Repositories (33)</a>
+  <a href="https://github.com/kmm405sa-cyber?tab=repositories">All Repositories (34)</a>
 </p>
