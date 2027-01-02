@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/ctxproof/"><img src="https://img.shields.io/badge/PyPI-ctxproof%20v2.1.0-10B981?style=flat-square&amp;labelColor=0F1419&amp;logo=pypi&amp;logoColor=white" alt="PyPI ctxproof v2.1.0" /></a>
+  <a href="https://pypi.org/project/ctxproof/"><img src="https://img.shields.io/badge/PyPI-ctxproof%20v2.3.0-10B981?style=flat-square&amp;labelColor=0F1419&amp;logo=pypi&amp;logoColor=white" alt="PyPI ctxproof v2.3.0" /></a>
   <a href="#open-source-contributions"><img src="https://img.shields.io/badge/upstream%20PRs-6%20open-F59E0B?style=flat-square&amp;labelColor=0F1419" alt="6 Open Upstream PRs" /></a>
   <a href="#core-standalone-utilities"><img src="https://img.shields.io/badge/CLI%20utilities-24%20zero--dep-2DD4BF?style=flat-square&amp;labelColor=0F1419" alt="24 Zero-Dependency CLI Utilities" /></a>
   <a href="https://github.com/kmm405sa-cyber?tab=repositories"><img src="https://img.shields.io/badge/repositories-34%20public-FB7185?style=flat-square&amp;labelColor=0F1419" alt="34 Public Repositories" /></a>
@@ -39,13 +39,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/kmm405sa-cyber/ctxproof"><code>ctxproof</code> v2.1.0</a> &nbsp;·&nbsp; Flagship Verification Layer</h3>
+      <h3><a href="https://github.com/kmm405sa-cyber/ctxproof"><code>ctxproof</code> v2.3.0</a> &nbsp;·&nbsp; Flagship Verification Layer</h3>
       <p><strong>Offline, deterministic verification layer for code changes and task contracts.</strong></p>
       <ul>
-        <li><strong>22 deterministic rules</strong> across secrets, AST security, docs drift, hygiene, tests, and supply chain (<code>DEP002</code>).</li>
-        <li><strong>15 verifiable claim kinds</strong> with JUnit XML, TAP, <code>unittest</code>, and <code>pytest</code> test-evidence collectors.</li>
-        <li><strong>Trusted external <code>--policy</code></strong> gates, bounded MCP stdio server, and optional <strong>Ed25519 signing</strong> (<code>ctxproof[signing]</code>).</li>
-        <li><strong>Zero mandatory runtime dependencies</strong> · <code>pip install ctxproof</code> · 353 verified tests · <a href="https://pypi.org/project/ctxproof/">PyPI</a> · <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a>.</li>
+        <li><strong>29 deterministic rules across 9 categories</strong> covering secrets, AST security, docs drift, context rot (<code>ROT001</code>–<code>ROT004</code>), hygiene, tests, and supply chain (<code>DEP002</code>).</li>
+        <li><strong>Symbol maps, token optimization &amp; parsers</strong>: <code>ctxproof map</code>, token-budget packing (<code>ctxproof context</code>), instruction audits (<code>INS001</code>–<code>INS006</code>), Python AST, 16-language lexers, and optional Tree-sitter CST (<code>ctxproof[parsers]</code>).</li>
+        <li><strong>15 verifiable claim kinds + offline NL claim verification</strong>, JUnit/TAP/<code>pytest</code> collectors, dry-run docs repair, diff-scoped formatting, and passive Claude Code <code>Stop</code> hooks.</li>
+        <li><strong>Trusted external <code>--policy</code></strong> gates, bounded <strong>14-tool MCP server</strong>, standalone binaries, and optional <strong>Ed25519 signing</strong> (<code>ctxproof[signing]</code>).</li>
+        <li><strong>Zero mandatory runtime dependencies</strong> · <code>pip install ctxproof</code> · 554 tests · <a href="https://pypi.org/project/ctxproof/">PyPI</a> · <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.3.0">GitHub Release v2.3.0</a>.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -79,7 +80,7 @@
 
 | Domain | Stack &amp; Tooling | Key Work |
 |---|---|---|
-| **Verification &amp; Policy Gates** | Python 3.11+ AST · Ed25519 · JSON Schema | `ctxproof v2.1.0`, `commitrisk`, `sqlguard`, `readmecheck` |
+| **Verification &amp; Policy Gates** | Python 3.11+ AST · Tree-sitter opt. · Ed25519 · JSON Schema | `ctxproof v2.3.0`, `commitrisk`, `sqlguard`, `readmecheck` |
 | **Rendering &amp; Streaming Systems** | TypeScript · Go · SSE · HTTP Middleware | `apache/echarts`, `ollama/ollama`, `go-chi/chi`, `agent-security` |
 | **Compilers &amp; .NET Tooling** | C# / .NET · IL Lowering · WPF / XAML | `icsharpcode/ILSpy`, `Tichau/FileConverter`, `bomdoctor`, `cronexplain` |
 | **Host, TLS &amp; Diagnostics** | Go · PowerShell · Node.js | `sslpeek`, `hostsguard`, `flakegrep`, `logburst`, `hashcheck` |
@@ -90,7 +91,7 @@
 
 | Tool | Runtime | Domain | Purpose |
 |---|---|---|---|
-| [`ctxproof`](https://github.com/kmm405sa-cyber/ctxproof) | Python | Verification Gate | `v2.1.0` — 22 diff rules, external `--policy`, 15 claim kinds, optional Ed25519 signing, and hardened MCP server. |
+| [`ctxproof`](https://github.com/kmm405sa-cyber/ctxproof) | Python | Verification Gate | `v2.3.0` — 29 diff/rot rules, symbol map, token optimizer, Tree-sitter opt., NL claims, Stop hook, 14-tool MCP &amp; Ed25519 signing. |
 | [`bomdoctor`](https://github.com/kmm405sa-cyber/bomdoctor) | C# / .NET | Encoding &amp; Security | Detects UTF BOMs, mixed line endings, zero-width characters, and Trojan Source bidi Unicode controls. |
 | [`cronexplain`](https://github.com/kmm405sa-cyber/cronexplain) | C# / .NET | Scheduling | Offline 5-field cron validator, human-readable explainer, and multi-job calendar collision detector. |
 | [`hashcheck`](https://github.com/kmm405sa-cyber/hashcheck) | C# / .NET | Integrity | Generates and verifies SHA-256 and SHA-512 checksum manifests. |
@@ -137,7 +138,7 @@
   Saudi Arabia &nbsp;·&nbsp;
   <a href="https://discord.gg/zqTrphJHTT">Discord</a> &nbsp;·&nbsp;
   <a href="https://pypi.org/project/ctxproof/">PyPI (<code>ctxproof</code>)</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.3.0">GitHub Release v2.3.0</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools">Flagship Suite</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber?tab=repositories">All Repositories (34)</a>
 </p>
