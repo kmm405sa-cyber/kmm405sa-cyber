@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/ctxproof-v2.1.0-10B981?style=flat-square&amp;labelColor=0F1419" alt="ctxproof v2.1.0" /></a>
+  <a href="https://pypi.org/project/ctxproof/"><img src="https://img.shields.io/badge/PyPI-ctxproof%20v2.1.0-10B981?style=flat-square&amp;labelColor=0F1419&amp;logo=pypi&amp;logoColor=white" alt="PyPI ctxproof v2.1.0" /></a>
   <a href="#open-source-contributions"><img src="https://img.shields.io/badge/upstream%20PRs-6%20open-F59E0B?style=flat-square&amp;labelColor=0F1419" alt="6 Open Upstream PRs" /></a>
   <a href="#core-standalone-utilities"><img src="https://img.shields.io/badge/CLI%20utilities-24%20zero--dep-2DD4BF?style=flat-square&amp;labelColor=0F1419" alt="24 Zero-Dependency CLI Utilities" /></a>
   <a href="https://github.com/kmm405sa-cyber?tab=repositories"><img src="https://img.shields.io/badge/repositories-34%20public-FB7185?style=flat-square&amp;labelColor=0F1419" alt="34 Public Repositories" /></a>
@@ -45,7 +45,7 @@
         <li><strong>22 deterministic rules</strong> across secrets, AST security, docs drift, hygiene, tests, and supply chain (<code>DEP002</code>).</li>
         <li><strong>15 verifiable claim kinds</strong> with JUnit XML, TAP, <code>unittest</code>, and <code>pytest</code> test-evidence collectors.</li>
         <li><strong>Trusted external <code>--policy</code></strong> gates, bounded MCP stdio server, and optional <strong>Ed25519 signing</strong> (<code>ctxproof[signing]</code>).</li>
-        <li><strong>Zero mandatory runtime dependencies</strong> · 353 verified tests · <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a>.</li>
+        <li><strong>Zero mandatory runtime dependencies</strong> · <code>pip install ctxproof</code> · 353 verified tests · <a href="https://pypi.org/project/ctxproof/">PyPI</a> · <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a>.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -136,7 +136,8 @@
 <p align="center">
   Saudi Arabia &nbsp;·&nbsp;
   <a href="https://discord.gg/zqTrphJHTT">Discord</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">ctxproof v2.1.0</a> &nbsp;·&nbsp;
+  <a href="https://pypi.org/project/ctxproof/">PyPI (<code>ctxproof</code>)</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools">Flagship Suite</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber?tab=repositories">All Repositories (34)</a>
 </p>
