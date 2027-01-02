@@ -2,18 +2,22 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-dark.svg" alt="Riv0Labs — Systems, Open Source and Developer Tooling" width="100%" />
+    <img src="assets/banner-dark.svg" alt="Riv0Labs — Verification, Systems, and Open Source" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <strong>Systems &amp; Open-Source Engineer</strong> — TypeScript &amp; Go rendering/streaming systems, .NET IL tooling, WPF desktop workflows, and zero-dependency CLI utilities.
+  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0"><img src="https://img.shields.io/badge/ctxproof-v2.1.0-10B981?style=flat-square&amp;labelColor=0F1419" alt="ctxproof v2.1.0" /></a>
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/upstream%20PRs-6%20open-F59E0B?style=flat-square&amp;labelColor=0F1419" alt="6 Open Upstream PRs" /></a>
+  <a href="#core-standalone-utilities"><img src="https://img.shields.io/badge/CLI%20utilities-24%20zero--dep-2DD4BF?style=flat-square&amp;labelColor=0F1419" alt="24 Zero-Dependency CLI Utilities" /></a>
+  <a href="https://github.com/kmm405sa-cyber?tab=repositories"><img src="https://img.shields.io/badge/repositories-34%20public-FB7185?style=flat-square&amp;labelColor=0F1419" alt="34 Public Repositories" /></a>
+  <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools"><img src="https://img.shields.io/badge/license-MIT-34D399?style=flat-square&amp;labelColor=0F1419" alt="MIT License" /></a>
 </p>
 
 <p align="center">
-  <a href="#open-source-contributions">Open-Source Contributions</a> &nbsp;·&nbsp;
-  <a href="#focus-areas">Focus Areas</a> &nbsp;·&nbsp;
-  <a href="#flagship-suite">Flagship Suite</a> &nbsp;·&nbsp;
+  <a href="#featured-releases">Featured Releases</a> &nbsp;·&nbsp;
+  <a href="#open-source-contributions">Upstream PRs</a> &nbsp;·&nbsp;
+  <a href="#focus-matrix">Focus Matrix</a> &nbsp;·&nbsp;
   <a href="#core-standalone-utilities">CLI Utilities (24)</a> &nbsp;·&nbsp;
   <a href="#engineering-standards">Standards</a>
 </p>
@@ -24,15 +28,43 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/overview-light.svg" />
-    <img src="assets/overview-dark.svg" alt="Riv0Labs Engineering Footprint and Runtime Breakdown" width="100%" />
+    <img src="assets/overview-dark.svg" alt="Riv0Labs Verification Metrics, Upstream Contributions, and CLI Runtime Distribution" width="100%" />
   </picture>
 </p>
 
 ---
 
+## Featured Releases
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kmm405sa-cyber/ctxproof"><code>ctxproof</code> v2.1.0</a> &nbsp;·&nbsp; Flagship Verification Layer</h3>
+      <p><strong>Offline, deterministic verification layer for code changes and task contracts.</strong></p>
+      <ul>
+        <li><strong>22 deterministic rules</strong> across secrets, AST security, docs drift, hygiene, tests, and supply chain (<code>DEP002</code>).</li>
+        <li><strong>15 verifiable claim kinds</strong> with JUnit XML, TAP, <code>unittest</code>, and <code>pytest</code> test-evidence collectors.</li>
+        <li><strong>Trusted external <code>--policy</code></strong> gates, bounded MCP stdio server, and optional <strong>Ed25519 signing</strong> (<code>ctxproof[signing]</code>).</li>
+        <li><strong>Zero mandatory runtime dependencies</strong> · 353 verified tests · <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">GitHub Release v2.1.0</a>.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools"><code>Riv0Labs-Unique-Tools</code></a> &nbsp;·&nbsp; Developer CLI Suite</h3>
+      <p><strong>Curated collection of 10 original zero-dependency utilities across five runtimes.</strong></p>
+      <ul>
+        <li>Covers encoding/Trojan Source auditing, cron collision checks, certificate inspection, log bursts, and SQL migration safety.</li>
+        <li>Backed by automated test suites, deterministic exit codes, <code>--json</code> output, and live demo captures.</li>
+        <li>Available standalone per tool or together with bilingual step-by-step guides in <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools/blob/main/TUTORIAL.md">English</a> and <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools/blob/main/TUTORIAL.ar.md">العربية</a>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Open-Source Contributions
 
-| Repository | Pull Request | Status | Area | Summary |
+| Repository | Pull Request | Status | Area | Contribution Summary |
 |---|---|---|---|---|
 | [`apache/echarts`](https://github.com/apache/echarts) | [`#22155`](https://github.com/apache/echarts/pull/22155) | `Open` | TypeScript / DataViz | Accounts for `moveHandleSize` in `SliderZoomView` layout placeholders and breadth splitting so horizontal and vertical sliders never clip outside container bounds. |
 | [`ollama/ollama`](https://github.com/ollama/ollama) | [`#21140`](https://github.com/ollama/ollama/pull/21140) | `Open` | Go / LLM Streaming | Streams `thinking_delta`, `signature_delta`, and `input_json_delta` SSE events in `WebSearchAnthropicWriter.writeStreamContentBlocks` for Anthropic web-search follow-up responses. |
@@ -43,19 +75,14 @@
 
 ---
 
-## Focus Areas
+## Focus Matrix
 
-- **.NET / C# Compilers &amp; Tooling** — IL decompilation, statement lowering, and deterministic encoding, schedule, and integrity analyzers (`ILSpy`, `bomdoctor`, `cronexplain`, `hashcheck`).
-- **TypeScript / Go Rendering &amp; Streaming Systems** — Canvas/SVG chart layout geometry, Anthropic SSE streaming pipelines, trusted-proxy IP handling, and race-safe Go TUIs (`echarts`, `ollama`, `chi`, `agent-security`, `flakegrep`, `logburst`).
-- **Windows Desktop Utilities** — Native WPF/XAML workflows, settings backup/restore pipelines, shell integration, and OS/TLS inspection (`FileConverter`, `hostsguard`, `sslpeek`, `pathdoctor`).
-- **CLI Automation &amp; Security Tooling** — Offline SQL migration safety linters, deterministic release/config auditors, pre-merge verification gates, and cross-platform CLI utilities (`Riv0Labs-Unique-Tools`, `sqlguard`, `commitrisk`, `ctxproof`).
-
----
-
-## Flagship Suite
-
-### [`Riv0Labs-Unique-Tools`](https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools)
-Curated suite of **10 original, zero-dependency developer CLI utilities** spanning C# / .NET, Go, Python, Node.js, and PowerShell — backed by automated test suites, GitHub Actions CI, demo screenshots, and step-by-step documentation in [English](https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools/blob/main/TUTORIAL.md) and [العربية](https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools/blob/main/TUTORIAL.ar.md).
+| Domain | Stack &amp; Tooling | Key Work |
+|---|---|---|
+| **Verification &amp; Policy Gates** | Python 3.11+ AST · Ed25519 · JSON Schema | `ctxproof v2.1.0`, `commitrisk`, `sqlguard`, `readmecheck` |
+| **Rendering &amp; Streaming Systems** | TypeScript · Go · SSE · HTTP Middleware | `apache/echarts`, `ollama/ollama`, `go-chi/chi`, `agent-security` |
+| **Compilers &amp; .NET Tooling** | C# / .NET · IL Lowering · WPF / XAML | `icsharpcode/ILSpy`, `Tichau/FileConverter`, `bomdoctor`, `cronexplain` |
+| **Host, TLS &amp; Diagnostics** | Go · PowerShell · Node.js | `sslpeek`, `hostsguard`, `flakegrep`, `logburst`, `hashcheck` |
 
 ---
 
@@ -63,6 +90,7 @@ Curated suite of **10 original, zero-dependency developer CLI utilities** spanni
 
 | Tool | Runtime | Domain | Purpose |
 |---|---|---|---|
+| [`ctxproof`](https://github.com/kmm405sa-cyber/ctxproof) | Python | Verification Gate | `v2.1.0` — 22 diff rules, external `--policy`, 15 claim kinds, optional Ed25519 signing, and hardened MCP server. |
 | [`bomdoctor`](https://github.com/kmm405sa-cyber/bomdoctor) | C# / .NET | Encoding &amp; Security | Detects UTF BOMs, mixed line endings, zero-width characters, and Trojan Source bidi Unicode controls. |
 | [`cronexplain`](https://github.com/kmm405sa-cyber/cronexplain) | C# / .NET | Scheduling | Offline 5-field cron validator, human-readable explainer, and multi-job calendar collision detector. |
 | [`hashcheck`](https://github.com/kmm405sa-cyber/hashcheck) | C# / .NET | Integrity | Generates and verifies SHA-256 and SHA-512 checksum manifests. |
@@ -71,7 +99,6 @@ Curated suite of **10 original, zero-dependency developer CLI utilities** spanni
 | [`pathdoctor`](https://github.com/kmm405sa-cyber/pathdoctor) | PowerShell | Windows / Environment | Detects duplicate, missing, and shadowed `PATH` entries. |
 | [`sqlguard`](https://github.com/kmm405sa-cyber/sqlguard) | Python | Database Safety | Offline SQL migration safety linter flagging `DROP`, `TRUNCATE`, unguarded `DELETE`/`UPDATE`, and unsafe `NOT NULL` columns. |
 | [`commitrisk`](https://github.com/kmm405sa-cyber/commitrisk) | Python | Release / Git | Deterministic git diff blast-radius and release-risk scorer (`0–100`). |
-| [`ctxproof`](https://github.com/kmm405sa-cyber/ctxproof) | Python | Change Verification | Offline, context-aware pre-merge gate for secrets, documentation drift, missing tests, hygiene, change risk, and lockfile drift. |
 | [`flakegrep`](https://github.com/kmm405sa-cyber/flakegrep) | Go | Test Reliability | Cross-language flaky-test pattern detector (`sleep`, wall-clock usage, unseeded randomness, hardcoded ports). |
 | [`logburst`](https://github.com/kmm405sa-cyber/logburst) | Go | Log Diagnostics | Offline log silent-gap and per-minute error-burst anomaly finder. |
 
@@ -101,14 +128,15 @@ Curated suite of **10 original, zero-dependency developer CLI utilities** spanni
 ## Engineering Standards
 
 - **Zero-dependency core** — Tools run directly on standard runtimes (`.NET`, `Go`, `Python`, `Node.js`, `PowerShell`) without external dependency trees.
-- **Safe by default** — Read-only analysis and dry-run modes precede any filesystem modification.
-- **Deterministic CLI output** — Predictable exit codes and `--json` output across utilities for shell pipelines and CI checks.
+- **Safe by default** — Offline analysis, allowlisted subprocess bounds, and dry-run modes precede any execution or write.
+- **Deterministic CLI output** — Predictable exit codes and `--json` schemas across utilities for shell pipelines and CI verification.
 
 ---
 
 <p align="center">
   Saudi Arabia &nbsp;·&nbsp;
   <a href="https://discord.gg/zqTrphJHTT">Discord</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kmm405sa-cyber/ctxproof/releases/tag/v2.1.0">ctxproof v2.1.0</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber/Riv0Labs-Unique-Tools">Flagship Suite</a> &nbsp;·&nbsp;
   <a href="https://github.com/kmm405sa-cyber?tab=repositories">All Repositories (34)</a>
 </p>

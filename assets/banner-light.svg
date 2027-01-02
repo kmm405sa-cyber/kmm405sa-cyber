@@ -1,92 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title desc">
-  <title id="title">Riv0Labs — Systems, Open Source and Developer Tooling</title>
-  <desc id="desc">GitHub profile hero for Riv0Labs (kmm405sa-cyber) on light theme.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Riv0Labs — Systems, Verification Tooling &amp; Open Source</title>
+  <desc id="desc">Profile header for Riv0Labs (kmm405sa-cyber) in Obsidian Emerald and Amber palette.</desc>
   <defs>
-    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="65%" stop-color="#f8fafc" />
-      <stop offset="100%" stop-color="#f1f5f9" />
+    <linearGradient id="bg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcfbf8" />
+      <stop offset="55%" stop-color="#f3f6f4" />
+      <stop offset="100%" stop-color="#f8f9f7" />
     </linearGradient>
-    <linearGradient id="topBarL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7" />
-      <stop offset="45%" stop-color="#4f46e5" />
-      <stop offset="100%" stop-color="#059669" />
+    <linearGradient id="ribbon_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#f43f5e" />
     </linearGradient>
-    <linearGradient id="rAccentL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" />
-      <stop offset="100%" stop-color="#2563eb" />
+    <linearGradient id="emGrad_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
-    <pattern id="dotGridL" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#cbd5e1" opacity="0.65" />
+    <radialGradient id="glowA_light" cx="14%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowB_light" cx="88%" cy="68%" r="38%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="archGrid_light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#059669" stroke-opacity="0.07" stroke-width="1" />
     </pattern>
-    <clipPath id="clipL">
-      <rect x="0" y="0" width="1200" height="280" rx="14" />
+    <clipPath id="clip_light">
+      <rect x="0" y="0" width="1200" height="300" rx="16" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#clipL)">
-    <rect width="1200" height="280" fill="url(#bgL)" />
-    <rect width="1200" height="280" fill="url(#dotGridL)" />
-    <rect width="1200" height="3.5" fill="url(#topBarL)" />
+  <g clip-path="url(#clip_light)">
+    <rect width="1200" height="300" fill="url(#bg_light)" />
+    <rect width="1200" height="300" fill="url(#archGrid_light)" />
+    <rect width="1200" height="300" fill="url(#glowA_light)" />
+    <rect width="1200" height="300" fill="url(#glowB_light)" />
+    <rect width="1200" height="4" fill="url(#ribbon_light)" />
 
-    <g transform="translate(46, 46)">
-      <polygon points="44,2 82,24 82,68 44,90 6,68 6,24" fill="#0f172a" stroke="#cbd5e1" stroke-width="2" />
-      <polygon points="44,8 77,27 77,65 44,84 11,65 11,27" fill="none" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2" />
-      <path d="M29 25 H48 C56 25 61 29.5 61 36.5 C61 42.5 57.5 46.5 51.5 48 L62 67 H51.5 L42 49 H37.5 V67 H29 V25 Z M37.5 32.5 V42 H47 C50.8 42 52.8 40 52.8 37.2 C52.8 34.3 50.8 32.5 47 32.5 H37.5 Z" fill="#f8fafc" />
-      <path d="M46 49 L51.5 48 L62 67 H51.5 Z" fill="url(#rAccentL)" />
+    <!-- Geometric Shield-Diamond Emblem -->
+    <g transform="translate(46, 44)">
+      <path d="M44 2 L82 18 L82 54 C82 74 63 87 44 94 C25 87 6 74 6 54 L6 18 Z" fill="#f6f8f6" stroke="#34d399" stroke-width="1.8" />
+      <path d="M44 9 L75 22 L75 53 C75 68 60 79 44 85 C28 79 13 68 13 53 L13 22 Z" fill="none" stroke="#d6dfd8" stroke-width="1.2" />
+      <path d="M30 28 H47 C54.5 28 59 32 59 38.5 C59 44 55.5 47.5 50 49 L60 66 H50 L41.5 50 H38 V66 H30 V28 Z M38 35 V44 H46 C49.5 44 51.3 42.2 51.3 39.5 C51.3 36.8 49.5 35 46 35 H38 Z" fill="#0f172a" />
+      <circle cx="63" cy="28" r="4.5" fill="url(#emGrad_light)" />
     </g>
 
-    <text x="150" y="68" fill="#0284c7" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.5">@kmm405sa-cyber  ·  Systems &amp; Open-Source Engineer</text>
-    <text x="150" y="114" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Riv0Labs</text>
+    <!-- Status Pill + Identity -->
+    <rect x="150" y="42" width="248" height="24" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="1" />
+    <circle cx="165" cy="54" r="3.8" fill="#047857" />
+    <text x="176" y="58" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.4">VERIFICATION · SYSTEMS · OSS</text>
 
-    <text x="48" y="168" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">TypeScript &amp; Go rendering/streaming systems · .NET IL tooling · Zero-dep CLI suites</text>
+    <text x="150" y="109" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Riv0Labs</text>
+    <text x="356" y="106" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="15" font-weight="600">@kmm405sa-cyber</text>
 
-    <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="600" text-anchor="middle">
-      <rect x="48" y="200" width="98" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" />
-      <text x="97" y="218" fill="#1d4ed8">TypeScript</text>
+    <text x="46" y="172" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="500">Verification gates, compiler internals, streaming backends &amp; zero-dep CLI suites</text>
 
-      <rect x="154" y="200" width="52" height="28" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1" />
-      <text x="180" y="218" fill="#0369a1">Go</text>
+    <!-- Language & Runtime Capsules -->
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="46" y="206" width="88" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="63" cy="221" r="4" fill="#f59e0b" />
+      <text x="74" y="225" fill="#1e293b">Python</text>
 
-      <rect x="214" y="200" width="92" height="28" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1" />
-      <text x="260" y="218" fill="#6d28d9">C# / .NET</text>
+      <rect x="142" y="206" width="66" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="159" cy="221" r="4" fill="#10b981" />
+      <text x="170" y="225" fill="#1e293b">Go</text>
 
-      <rect x="314" y="200" width="74" height="28" rx="6" fill="#fefce8" stroke="#fde047" stroke-width="1" />
-      <text x="351" y="218" fill="#a16207">Python</text>
+      <rect x="216" y="206" width="112" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="233" cy="221" r="4" fill="#38bdf8" />
+      <text x="244" y="225" fill="#1e293b">TypeScript</text>
 
-      <rect x="396" y="200" width="98" height="28" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" />
-      <text x="445" y="218" fill="#1e40af">PowerShell</text>
+      <rect x="336" y="206" width="104" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="353" cy="221" r="4" fill="#a855f7" />
+      <text x="364" y="225" fill="#1e293b">C# / .NET</text>
 
-      <rect x="502" y="200" width="80" height="28" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1" />
-      <text x="542" y="218" fill="#15803d">Node.js</text>
+      <rect x="448" y="206" width="114" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="465" cy="221" r="4" fill="#fb7185" />
+      <text x="476" y="225" fill="#1e293b">PowerShell</text>
 
-      <rect x="590" y="200" width="92" height="28" rx="6" fill="#f0fdfa" stroke="#5eead4" stroke-width="1" />
-      <text x="636" y="218" fill="#0f766e">Zero Deps</text>
+      <rect x="570" y="206" width="92" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="587" cy="221" r="4" fill="#2dd4bf" />
+      <text x="598" y="225" fill="#1e293b">Node.js</text>
     </g>
 
-    <rect x="720" y="36" width="434" height="206" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
-    <line x1="720" y1="70" x2="1154" y2="70" stroke="#e2e8f0" stroke-width="1" />
-    <circle cx="742" cy="53" r="4.5" fill="#ef4444" fill-opacity="0.7" />
-    <circle cx="757" cy="53" r="4.5" fill="#f59e0b" fill-opacity="0.7" />
-    <circle cx="772" cy="53" r="4.5" fill="#10b981" fill-opacity="0.7" />
-    <text x="792" y="57" fill="#64748b" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12">riv0labs.manifest.json</text>
+    <text x="46" y="270" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">Saudi Arabia  ·  MIT Open Source  ·  Deterministic by Design</text>
 
-    <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="12">
-      <text x="740" y="102" fill="#64748b">"upstream":</text>
-      <text x="836" y="102" fill="#0369a1">"echarts · ollama · chi · ILSpy"</text>
+    <!-- Right 2x2 Architectural Bento KPI Grid -->
+    <g transform="translate(692, 34)">
+      <!-- Card 1: Flagship ctxproof v2.1.0 -->
+      <rect x="0" y="0" width="224" height="108" rx="12" fill="#ffffff" stroke="#34d399" stroke-width="1.3" />
+      <rect x="14" y="14" width="106" height="20" rx="5" fill="#ecfdf5" />
+      <text x="67" y="28" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">FLAGSHIP v2.1.0</text>
+      <text x="16" y="62" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">ctxproof</text>
+      <text x="16" y="86" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11">22 rules · Policy · Ed25519</text>
 
-      <text x="740" y="132" fill="#64748b">"domains":</text>
-      <text x="836" y="132" fill="#6d28d9">"Rendering · SSE · IL AST · WPF"</text>
+      <!-- Card 2: Upstream PRs -->
+      <rect x="238" y="0" width="224" height="108" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.3" />
+      <rect x="252" y="14" width="104" height="20" rx="5" fill="#fffbeb" />
+      <text x="304" y="28" fill="#b45309" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">UPSTREAM PRs</text>
+      <text x="254" y="62" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">6 Active PRs</text>
+      <text x="254" y="86" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11">ollama · echarts · ILSpy · chi</text>
 
-      <text x="740" y="162" fill="#64748b">"cliTools":</text>
-      <text x="836" y="162" fill="#047857">"24 standalone · 0 ext deps"</text>
+      <!-- Card 3: CLI Suite -->
+      <rect x="0" y="122" width="224" height="108" rx="12" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.3" />
+      <rect x="14" y="136" width="106" height="20" rx="5" fill="#f0fdfa" />
+      <text x="67" y="150" fill="#0f766e" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">ZERO-DEP TOOLS</text>
+      <text x="16" y="184" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">24 CLI Tools</text>
+      <text x="16" y="208" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11">5 runtimes · 10-tool suite</text>
 
-      <text x="740" y="192" fill="#64748b">"standards":</text>
-      <text x="836" y="192" fill="#334155">"Dry-Run Safe · Deterministic"</text>
-
-      <text x="740" y="222" fill="#64748b">"region":</text>
-      <text x="836" y="222" fill="#b45309">"Saudi Arabia"</text>
+      <!-- Card 4: Reliability -->
+      <rect x="238" y="122" width="224" height="108" rx="12" fill="#ffffff" stroke="#fb7185" stroke-width="1.3" />
+      <rect x="252" y="136" width="114" height="20" rx="5" fill="#fff1f2" />
+      <text x="309" y="150" fill="#be123c" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">VERIFIED SUITE</text>
+      <text x="254" y="184" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800">353 Tests</text>
+      <text x="254" y="208" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11">Offline · Safe · Reproducible</text>
     </g>
   </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#d6dfd8" stroke-width="1.5" />
 </svg>

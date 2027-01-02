@@ -1,79 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-labelledby="title desc">
-  <title id="title">Riv0Labs Engineering Footprint &amp; Runtime Breakdown</title>
-  <desc id="desc">Visual breakdown of upstream open-source contributions and 24 zero-dependency CLI tools across 5 runtimes on light theme.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-labelledby="title desc">
+  <title id="title">Riv0Labs Engineering Footprint &amp; Verification Overview</title>
+  <desc id="desc">Three-module dashboard showing ctxproof v2.1.0 metrics, upstream open-source PR reach, and 24 standalone CLI tools by runtime.</desc>
 
-  <rect x="0.75" y="0.75" width="588.5" height="203.5" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
-  <text x="24" y="34" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Upstream Open-Source Footprint</text>
-  <rect x="442" y="17" width="124" height="22" rx="11" fill="#dcfce7" stroke="#86efac" stroke-width="1" />
-  <text x="504" y="31.5" fill="#15803d" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">6 ACTIVE PRs</text>
+  <!-- Panel 1: ctxproof v2.1.0 Highlight -->
+  <rect x="1" y="1" width="376" height="234" rx="14" fill="#ffffff" stroke="#d6dfd8" stroke-width="1.5" />
+  <text x="22" y="34" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">ctxproof v2.1.0</text>
+  <rect x="266" y="17" width="90" height="22" rx="11" fill="#ecfdf5" stroke="#34d399" stroke-width="1" />
+  <text x="311" y="31.5" fill="#047857" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">RELEASED</text>
+  <text x="22" y="55" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">Offline verification &amp; signed evidence layer</text>
+
+  <g font-family="'Cascadia Code', Consolas, monospace">
+    <rect x="22" y="72" width="160" height="44" rx="8" fill="#f6f8f6" stroke="#d6dfd8" stroke-width="1" />
+    <text x="34" y="90" fill="#64748b" font-size="10.5">DIFF RULES</text>
+    <text x="34" y="108" fill="#047857" font-size="15" font-weight="700">22 Rules</text>
+
+    <rect x="194" y="72" width="162" height="44" rx="8" fill="#f6f8f6" stroke="#d6dfd8" stroke-width="1" />
+    <text x="206" y="90" fill="#64748b" font-size="10.5">AGENT CLAIMS</text>
+    <text x="206" y="108" fill="#b45309" font-size="15" font-weight="700">15 Kinds</text>
+
+    <rect x="22" y="126" width="160" height="44" rx="8" fill="#f6f8f6" stroke="#d6dfd8" stroke-width="1" />
+    <text x="34" y="144" fill="#64748b" font-size="10.5">CRYPTO SIGNING</text>
+    <text x="34" y="162" fill="#0f766e" font-size="14" font-weight="700">Ed25519 opt.</text>
+
+    <rect x="194" y="126" width="162" height="44" rx="8" fill="#f6f8f6" stroke="#d6dfd8" stroke-width="1" />
+    <text x="206" y="144" fill="#64748b" font-size="10.5">TEST SUITE</text>
+    <text x="206" y="162" fill="#be123c" font-size="14" font-weight="700">353 Tests</text>
+
+    <rect x="22" y="182" width="334" height="32" rx="8" fill="#ecfdf5" stroke="#34d399" stroke-width="1" />
+    <text x="189" y="202" fill="#047857" font-size="11.5" font-weight="700" text-anchor="middle">0 mandatory deps · schema 2 · MCP server</text>
+  </g>
+
+  <!-- Panel 2: Upstream Open-Source PRs -->
+  <rect x="394" y="1" width="424" height="234" rx="14" fill="#ffffff" stroke="#d6dfd8" stroke-width="1.5" />
+  <text x="416" y="34" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Upstream Contributions</text>
+  <rect x="698" y="17" width="100" height="22" rx="11" fill="#fffbeb" stroke="#f59e0b" stroke-width="1" />
+  <text x="748" y="31.5" fill="#b45309" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">6 OPEN PRs</text>
 
   <g font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">
-    <text x="24" y="64" fill="#1e293b" font-weight="600">ollama/ollama</text>
-    <text x="256" y="64" fill="#64748b" text-anchor="end">192k★</text>
-    <rect x="270" y="54" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="54" width="296" height="10" rx="5" fill="#0284c7" />
+    <text x="416" y="68" fill="#0f172a" font-weight="600">ollama/ollama</text>
+    <text x="624" y="68" fill="#64748b" text-anchor="end">192.2k★</text>
+    <rect x="636" y="59" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="59" width="162" height="9" rx="4.5" fill="#10b981" />
 
-    <text x="24" y="88" fill="#1e293b" font-weight="600">apache/echarts</text>
-    <text x="256" y="88" fill="#64748b" text-anchor="end">68.2k★</text>
-    <rect x="270" y="78" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="78" width="204" height="10" rx="5" fill="#4f46e5" />
+    <text x="416" y="94" fill="#0f172a" font-weight="600">apache/echarts</text>
+    <text x="624" y="94" fill="#64748b" text-anchor="end">68.2k★</text>
+    <rect x="636" y="85" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="85" width="115" height="9" rx="4.5" fill="#f59e0b" />
 
-    <text x="24" y="112" fill="#1e293b" font-weight="600">icsharpcode/ILSpy</text>
-    <text x="256" y="112" fill="#64748b" text-anchor="end">27.4k★</text>
-    <rect x="270" y="102" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="102" width="138" height="10" rx="5" fill="#7c3aed" />
+    <text x="416" y="120" fill="#0f172a" font-weight="600">icsharpcode/ILSpy</text>
+    <text x="624" y="120" fill="#64748b" text-anchor="end">27.5k★</text>
+    <rect x="636" y="111" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="111" width="79" height="9" rx="4.5" fill="#2dd4bf" />
 
-    <text x="24" y="136" fill="#1e293b" font-weight="600">go-chi/chi</text>
-    <text x="256" y="136" fill="#64748b" text-anchor="end">23.4k★</text>
-    <rect x="270" y="126" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="126" width="124" height="10" rx="5" fill="#0891b2" />
+    <text x="416" y="146" fill="#0f172a" font-weight="600">go-chi/chi</text>
+    <text x="624" y="146" fill="#64748b" text-anchor="end">23.4k★</text>
+    <rect x="636" y="137" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="137" width="71" height="9" rx="4.5" fill="#38bdf8" />
 
-    <text x="24" y="160" fill="#1e293b" font-weight="600">Tichau/FileConverter</text>
-    <text x="256" y="160" fill="#64748b" text-anchor="end">16.0k★</text>
-    <rect x="270" y="150" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="150" width="98" height="10" rx="5" fill="#059669" />
+    <text x="416" y="172" fill="#0f172a" font-weight="600">Tichau/FileConverter</text>
+    <text x="624" y="172" fill="#64748b" text-anchor="end">16.0k★</text>
+    <rect x="636" y="163" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="163" width="55" height="9" rx="4.5" fill="#a855f7" />
 
-    <text x="24" y="184" fill="#1e293b" font-weight="600">solongate/agent-security</text>
-    <text x="256" y="184" fill="#64748b" text-anchor="end">690★</text>
-    <rect x="270" y="174" width="296" height="10" rx="5" fill="#e2e8f0" />
-    <rect x="270" y="174" width="52" height="10" rx="5" fill="#d97706" />
+    <text x="416" y="198" fill="#0f172a" font-weight="600">solongate/agent-security</text>
+    <text x="624" y="198" fill="#64748b" text-anchor="end">689★</text>
+    <rect x="636" y="189" width="162" height="9" rx="4.5" fill="#e2e8f0" />
+    <rect x="636" y="189" width="30" height="9" rx="4.5" fill="#fb7185" />
   </g>
+  <text x="416" y="220" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">TypeScript · Go SSE/HTTP/TUI · C# IL/WPF</text>
 
-  <rect x="610.75" y="0.75" width="588.5" height="203.5" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
-  <text x="634" y="34" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Standalone CLI Utilities by Runtime</text>
-  <rect x="1044" y="17" width="132" height="22" rx="11" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1" />
-  <text x="1110" y="31.5" fill="#0369a1" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">24 ZERO-DEP TOOLS</text>
+  <!-- Panel 3: Runtime Bar Chart (24 CLI Tools) -->
+  <rect x="835" y="1" width="364" height="234" rx="14" fill="#ffffff" stroke="#d6dfd8" stroke-width="1.5" />
+  <text x="857" y="34" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">CLI Utilities by Runtime</text>
+  <rect x="1084" y="17" width="94" height="22" rx="11" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="1" />
+  <text x="1131" y="31.5" fill="#0f766e" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">24 TOOLS</text>
 
-  <g>
-    <rect x="634" y="56" width="199" height="12" rx="4" fill="#ca8a04" />
-    <rect x="836" y="56" width="88" height="12" rx="4" fill="#0284c7" />
-    <rect x="927" y="56" width="88" height="12" rx="4" fill="#2563eb" />
-    <rect x="1018" y="56" width="88" height="12" rx="4" fill="#16a34a" />
-    <rect x="1109" y="56" width="67" height="12" rx="4" fill="#9333ea" />
+  <!-- Vertical bars baseline y=170, max height=90 for 9 tools -->
+  <g font-family="'Cascadia Code', Consolas, monospace" text-anchor="middle">
+    <!-- Python: 9 -> h=90, y=80 -->
+    <text x="886" y="72" fill="#0f172a" font-size="12" font-weight="700">9</text>
+    <rect x="866" y="80" width="40" height="90" rx="6" fill="#f59e0b" />
+    <text x="886" y="188" fill="#64748b" font-size="11">Py</text>
+
+    <!-- Go: 4 -> h=48, y=122 -->
+    <text x="950" y="114" fill="#0f172a" font-size="12" font-weight="700">4</text>
+    <rect x="930" y="122" width="40" height="48" rx="6" fill="#10b981" />
+    <text x="950" y="188" fill="#64748b" font-size="11">Go</text>
+
+    <!-- PowerShell: 4 -> h=48, y=122 -->
+    <text x="1014" y="114" fill="#0f172a" font-size="12" font-weight="700">4</text>
+    <rect x="994" y="122" width="40" height="48" rx="6" fill="#2dd4bf" />
+    <text x="1014" y="188" fill="#64748b" font-size="11">PS</text>
+
+    <!-- Node.js: 4 -> h=48, y=122 -->
+    <text x="1078" y="114" fill="#0f172a" font-size="12" font-weight="700">4</text>
+    <rect x="1058" y="122" width="40" height="48" rx="6" fill="#38bdf8" />
+    <text x="1078" y="188" fill="#64748b" font-size="11">JS</text>
+
+    <!-- C#/.NET: 3 -> h=38, y=132 -->
+    <text x="1142" y="124" fill="#0f172a" font-size="12" font-weight="700">3</text>
+    <rect x="1122" y="132" width="40" height="38" rx="6" fill="#fb7185" />
+    <text x="1142" y="188" fill="#64748b" font-size="11">C#</text>
   </g>
-
-  <g font-family="'Cascadia Code', Consolas, monospace" font-size="12">
-    <circle cx="640" cy="96" r="5" fill="#ca8a04" />
-    <text x="653" y="100" fill="#0f172a" font-weight="600">Python</text>
-    <text x="764" y="100" fill="#475569">9 tools (37.5%)</text>
-
-    <circle cx="916" cy="96" r="5" fill="#0284c7" />
-    <text x="929" y="100" fill="#0f172a" font-weight="600">Go</text>
-    <text x="1040" y="100" fill="#475569">4 tools (16.7%)</text>
-
-    <circle cx="640" cy="126" r="5" fill="#2563eb" />
-    <text x="653" y="130" fill="#0f172a" font-weight="600">PowerShell</text>
-    <text x="764" y="130" fill="#475569">4 tools (16.7%)</text>
-
-    <circle cx="916" cy="126" r="5" fill="#16a34a" />
-    <text x="929" y="130" fill="#0f172a" font-weight="600">Node.js</text>
-    <text x="1040" y="130" fill="#475569">4 tools (16.7%)</text>
-
-    <circle cx="640" cy="156" r="5" fill="#9333ea" />
-    <text x="653" y="160" fill="#0f172a" font-weight="600">C# / .NET</text>
-    <text x="764" y="160" fill="#475569">3 tools (12.5%)</text>
-
-    <rect x="634" y="172" width="542" height="18" rx="4" fill="#f8fafc" />
-    <text x="642" y="185" fill="#475569" font-size="11">+ Riv0Labs-Unique-Tools suite · automated tests · bilingual tutorials (EN / AR)</text>
-  </g>
+  <line x1="857" y1="170" x2="1177" y2="170" stroke="#d6dfd8" stroke-width="1" />
+  <text x="857" y="214" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">+ 10-tool Riv0Labs-Unique-Tools flagship suite</text>
 </svg>
